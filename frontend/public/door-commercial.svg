@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs><linearGradient id="city" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5d6163"/><stop offset="1" stop-color="#181a1b"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="url(#city)"/>
+  <path d="M0 760h800v240H0z" fill="#111"/>
+  <rect x="109" y="78" width="582" height="763" fill="#080808"/>
+  <rect x="148" y="117" width="504" height="685" fill="#d7d7d2"/>
+  <rect x="172" y="141" width="215" height="637" fill="#1d282c"/>
+  <rect x="413" y="141" width="215" height="637" fill="#1d282c"/>
+  <path d="M172 141h215v637H172zM413 141h215v637H413z" fill="none" stroke="#f26b21" stroke-width="13"/>
+  <rect x="355" y="414" width="90" height="14" fill="#f26b21"/>
+  <text x="42" y="83" fill="#fff" font-family="Arial, sans-serif" font-size="18" letter-spacing="4">DASHDOOR / 06</text>
+  <text x="42" y="938" fill="#fff" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">BUILT FOR BUSINESS</text>
+</svg>

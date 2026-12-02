@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#ede9e2"/>
+  <path d="M0 1000 800 790v210H0z" fill="#b99170"/>
+  <path d="M0 0h800v850L0 1000z" fill="#f8f7f3"/>
+  <rect x="222" y="89" width="355" height="780" fill="#111"/>
+  <rect x="257" y="124" width="285" height="710" fill="#ebe3d8"/>
+  <rect x="290" y="162" width="219" height="225" fill="#171717"/>
+  <rect x="307" y="179" width="185" height="190" fill="#f9f9f5"/>
+  <rect x="290" y="432" width="219" height="354" fill="#d2c5b4"/>
+  <line x1="290" y1="609" x2="509" y2="609" stroke="#aa9882" stroke-width="8"/>
+  <circle cx="474" cy="590" r="10" fill="#111"/>
+  <text x="42" y="83" fill="#111" font-family="Arial, sans-serif" font-size="18" letter-spacing="4">DASHDOOR / 02</text>
+  <text x="42" y="938" fill="#111" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">QUIETLY CRAFTED</text>
+</svg>

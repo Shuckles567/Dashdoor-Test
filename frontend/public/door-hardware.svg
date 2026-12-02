@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#eeeae2"/>
+  <rect x="130" y="120" width="540" height="720" fill="#1a1a1a"/>
+  <rect x="170" y="160" width="460" height="640" fill="#f7f7f5"/>
+  <rect x="198" y="188" width="404" height="584" fill="#efefeb" stroke="#c7c2b9" stroke-width="3"/>
+  <circle cx="365" cy="480" r="54" fill="#f26b21"/><circle cx="365" cy="480" r="20" fill="#111"/>
+  <rect x="465" y="391" width="25" height="178" rx="12" fill="#111"/>
+  <rect x="487" y="410" width="22" height="140" rx="11" fill="#f26b21"/>
+  <circle cx="315" cy="634" r="12" fill="#111"/><circle cx="415" cy="634" r="12" fill="#111"/>
+  <text x="42" y="83" fill="#111" font-family="Arial, sans-serif" font-size="18" letter-spacing="4">DASHDOOR / 07</text>
+  <text x="42" y="938" fill="#111" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">THE FINISHING TOUCH</text>
+</svg>

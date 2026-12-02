@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#d1ccc1"/>
+  <path d="M0 0h800v1000H0z" fill="#8b6d55" opacity=".3"/>
+  <path d="M0 130 190 0h90v1000H0zM315 0h85v1000h-85zM530 0h82v1000h-82zM735 0h65v1000h-65z" fill="#69513f" opacity=".4"/>
+  <rect x="160" y="111" width="480" height="716" fill="#171717"/>
+  <rect x="193" y="144" width="208" height="650" fill="#9c775b"/>
+  <rect x="399" y="144" width="208" height="650" fill="#ad8768"/>
+  <path d="M193 144h208v650H193zM399 144h208v650H399z" fill="none" stroke="#111" stroke-width="12"/>
+  <line x1="212" y1="480" x2="381" y2="480" stroke="#111" stroke-width="10"/><line x1="421" y1="480" x2="589" y2="480" stroke="#111" stroke-width="10"/>
+  <circle cx="379" cy="499" r="11" fill="#f26b21"/><circle cx="421" cy="499" r="11" fill="#f26b21"/>
+  <text x="42" y="83" fill="#111" font-family="Arial, sans-serif" font-size="18" letter-spacing="4">DASHDOOR / 05</text>
+  <text x="42" y="938" fill="#fff" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">OLD SOUL / NEW BUILD</text>
+</svg>

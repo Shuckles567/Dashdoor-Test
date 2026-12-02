@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f3f0e9"/><stop offset="1" stop-color="#c9d0c9"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect y="820" width="800" height="180" fill="#171717"/>
+  <rect x="183" y="82" width="434" height="760" rx="5" fill="#101010"/>
+  <rect x="218" y="117" width="364" height="690" fill="#d9d0c2"/>
+  <rect x="254" y="153" width="292" height="248" fill="#222"/>
+  <rect x="274" y="173" width="252" height="208" fill="#f26b21"/>
+  <path d="M274 173h252v208H274z" fill="#111" opacity=".15"/>
+  <rect x="254" y="438" width="292" height="332" fill="#b9aa96"/>
+  <line x1="254" y1="604" x2="546" y2="604" stroke="#8c7e6d" stroke-width="10"/>
+  <rect x="507" y="579" width="17" height="42" rx="8" fill="#f26b21"/>
+  <text x="44" y="92" fill="#111" font-family="Arial, sans-serif" font-size="18" letter-spacing="4">DASHDOOR / 01</text>
+  <text x="44" y="944" fill="#fff" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">BUILT TO WELCOME</text>
+</svg>

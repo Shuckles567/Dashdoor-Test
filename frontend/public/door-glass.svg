@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c8e5ea"/><stop offset="1" stop-color="#88afb4"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="#d8e8e6"/>
+  <rect width="800" height="690" fill="url(#sky)"/>
+  <path d="M0 700 140 565l110 75 130-185 160 140 110-72 150 124v353H0z" fill="#3d534e"/>
+  <rect x="166" y="82" width="468" height="785" fill="#111"/>
+  <rect x="198" y="114" width="188" height="720" fill="#a8d6d5" opacity=".75"/>
+  <rect x="414" y="114" width="188" height="720" fill="#a8d6d5" opacity=".75"/>
+  <path d="M198 114h188v720H198zM414 114h188v720H414z" fill="none" stroke="#f26b21" stroke-width="12"/>
+  <line x1="402" y1="105" x2="402" y2="844" stroke="#111" stroke-width="14"/>
+  <circle cx="365" cy="481" r="8" fill="#111"/><circle cx="438" cy="481" r="8" fill="#111"/>
+  <text x="42" y="83" fill="#111" font-family="Arial, sans-serif" font-size="18" letter-spacing="4">DASHDOOR / 03</text>
+  <text x="42" y="938" fill="#111" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">LET THE LIGHT IN</text>
+</svg>

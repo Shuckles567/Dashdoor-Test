@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#f0dfce"/>
+  <rect y="690" width="800" height="310" fill="#a96f4d"/>
+  <path d="M0 700 130 556l160 96 148-194 160 135 202-123v526H0z" fill="#6e8869" opacity=".9"/>
+  <rect x="139" y="103" width="522" height="710" fill="#171717"/>
+  <rect x="171" y="135" width="220" height="646" fill="#c9e6db" opacity=".85"/>
+  <rect x="409" y="135" width="220" height="646" fill="#c9e6db" opacity=".85"/>
+  <path d="M171 135h220v646H171zM409 135h220v646H409z" fill="none" stroke="#f26b21" stroke-width="10"/>
+  <rect x="112" y="781" width="576" height="22" fill="#111"/>
+  <text x="42" y="83" fill="#111" font-family="Arial, sans-serif" font-size="18" letter-spacing="4">DASHDOOR / 04</text>
+  <text x="42" y="938" fill="#fff" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">ROOM TO BREATHE</text>
+</svg>
